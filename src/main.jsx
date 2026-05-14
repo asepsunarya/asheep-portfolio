@@ -1,6 +1,6 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
-import { ArrowUpRight, Github, Mail, MapPin, Sparkles } from 'lucide-react';
+import { ArrowUpRight, ExternalLink, Mail, MapPin, Sparkles } from 'lucide-react';
 import './styles.css';
 
 const projects = [
@@ -108,7 +108,7 @@ function App() {
         </div>
         <div className="footerLinks">
           <a href="mailto:hello@example.com"><Mail size={18} /> Email</a>
-          <a href="https://github.com/" target="_blank" rel="noreferrer"><Github size={18} /> GitHub</a>
+          <a href="https://github.com/" target="_blank" rel="noreferrer"><ExternalLink size={18} /> GitHub</a>
         </div>
       </footer>
     </main>
